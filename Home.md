@@ -5,7 +5,8 @@
 * [Extended Examples](#extended-examples)
  * [Creating array with all allowed JSON values](#creating-array-with-all-allowed-json-values)
  * [Creating multi level objects](#creating-multi-level-objects)
-* [Implementation notes](#Implementation notes)
+* [Implementation notes](#implementation-notes)
+* [Future developments](#future-developments)
 
 ## Motive
 The JSON Builder project aims to solve the problem of learning multiple ways to build JSON structures in Java. JSON Builder will help productivity if you often come across different [libraries](http://json.org/) that essentially build JSON structures and you don`t rely exclusively on serialization of objects when building those structures. It does this by providing its own method of building JSON structures for multiple JSON libraries. Current implementation includes support for GSON, Jackson and MongoDB. Not much code is required to support additional implementations.
@@ -66,7 +67,7 @@ Returns
    }
 ]
 ```
-json is instance of com.google.gson.JsonArray
+In this example, json is an instance of com.google.gson.JsonArray .
 
 #### Creating multi level objects
 ```
@@ -86,10 +87,11 @@ Returns
    }
 }
 ```
-json is instance of com.mongodb.BasicDBObject
+In this example, json is an instance of com.mongodb.BasicDBObject .
 
 ## Implementation notes
-* JSON Builder adheres to the [JSON specification](http://json.org/), but allows implementation specific behaviour when inserting objects cast to anything not matching the standard JSON types. Calling toString is the default behaviour, but this allows ie. the MongoDB implementation to insert org.bson.types.ObjectId directly.
+* JSON Builder handles errors and edge cases gracefully, trying to create something meaningful and expected instead of throwing exceptions. This allows for a simpler and more forgiving API and smoother learning. Relying on tests to assert your assumptions is a good idea when developing against JSON Builder.
+* JSON Builder adheres to the [JSON specification](http://json.org/) but allows implementation specific behavior when inserting objects cast to anything not matching the standard JSON types. Calling toString is the default behavior, but this allows ie. the MongoDB implementation to insert org.bson.types.ObjectId directly.
 * Version will be bumped from 0.x to 1.x only when contributions from others are made and when I`m convinced the interface is simple and solid.
 
 ## Future developments
