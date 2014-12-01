@@ -3,7 +3,7 @@
 * [Motive](##Movite)
 * [Simple Example](##Simple Example)
 * [Extended Use Cases](##Extended Use Cases)
-** [Create object with all allowed JSON values](###Create object with all allowed JSON values)
+ * [Create object with all allowed JSON values](###Create object with all allowed JSON values)
 
 ## Motive
 The JSON builder project aims to solve the problem of learning multiple ways to build JSON structures in Java. JSON builder will help productivity if you often come across different [libraries](http://json.org/) that essentially build JSON structures and you don`t rely exclusively on serialization of objects when building those structures. It does this by providing its own method of building JSON structures for multiple JSON libraries. Current implementation includes support for GSON, Jackson and MongoDB. Not much code is required to support additional implementations.
@@ -12,7 +12,13 @@ The JSON builder project aims to solve the problem of learning multiple ways to 
 ```
 new JsonBuilder(new GsonAdapter()).
       array("string", "stringtwo").
-      object("object", 7).build();
+      object("object", 7).build().toString();
+```
+Or
+```
+new JsonBuilder(new JacksonAdapter()).
+      array("string", "stringtwo").
+      object("object", 7).build().toString();
 ```
 Returns
 ```
@@ -24,5 +30,15 @@ Returns
    }
 ]
 ```
-## Extended Use Cases
-### Create object with all allowed JSON values
+## Extended Examples
+**Create array with all allowed JSON values**
+```
+Object json = new JsonBuilder(new GsonAdapter).
+      array("string", "stringtwo").
+      array(5, 223).
+      array(true, false).
+      array((String) null, (String) null).
+      array().array(4,6,9).up().
+      object("object", 7).build();
+```
+json is instance of com.google.gson.JsonArray
