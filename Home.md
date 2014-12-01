@@ -1,10 +1,10 @@
 # JSON Builder Documentation
 
-* [Motive](##Movite)
-* [Simple Example](##Simple Example)
-* [Extended Use Cases](##Extended Use Cases)
- * [Create object with all allowed JSON values](####Create object with all allowed JSON values)
- * [Creating multi level objects](####Creating multi level objects)
+* [Motive](#motive)
+* [Simple Example](#simple-example)
+* [Extended Examples](#extended-examples)
+ * [Creating array with all allowed JSON values](#creating-array-with-all-allowed-json-values)
+ * [Creating multi level objects](#creating-multi-level-objects)
 
 ## Motive
 The JSON Builder project aims to solve the problem of learning multiple ways to build JSON structures in Java. JSON Builder will help productivity if you often come across different [libraries](http://json.org/) that essentially build JSON structures and you don`t rely exclusively on serialization of objects when building those structures. It does this by providing its own method of building JSON structures for multiple JSON libraries. Current implementation includes support for GSON, Jackson and MongoDB. Not much code is required to support additional implementations.
