@@ -40,5 +40,27 @@ Object json = new JsonBuilder(new GsonAdapter).
       array((String) null, (String) null).
       array().array(4,6,9).up().
       object("object", 7).build();
+return json.toString();
+```
+Returns
+```
+[
+   "string",
+   "stringtwo",
+   5,
+   223,
+   true,
+   false,
+   null,
+   null,
+   [
+      4,
+      6,
+      9
+   ],
+   {
+      "object":7
+   }
+]
 ```
 json is instance of com.google.gson.JsonArray
