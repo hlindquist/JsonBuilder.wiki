@@ -31,7 +31,7 @@ Returns
 ]
 ```
 ## Extended Examples
-**Create array with all allowed JSON values**
+**Creating array with all allowed JSON values**
 ```
 Object json = new JsonBuilder(new GsonAdapter).
       array("string", "stringtwo").
@@ -64,3 +64,23 @@ Returns
 ]
 ```
 json is instance of com.google.gson.JsonArray
+
+**Creating multi level objects**
+```
+Object json = new JsonBuilder(new MongoDbAdapter()).
+        object("first").
+          object("second").
+            object("third", "okk").build();
+return json.toString();
+```
+Returns
+```
+{
+   "first":{
+      "second":{
+         "third":"okk"
+      }
+   }
+}
+```
+json is instance of com.mongodb.BasicDBObject
