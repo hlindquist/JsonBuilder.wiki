@@ -5,6 +5,7 @@
 * [Extended Examples](#extended-examples)
  * [Creating array with all allowed JSON values](#creating-array-with-all-allowed-json-values)
  * [Creating multi level objects](#creating-multi-level-objects)
+* [Implementation notes](#Implementation notes)
 
 ## Motive
 The JSON Builder project aims to solve the problem of learning multiple ways to build JSON structures in Java. JSON Builder will help productivity if you often come across different [libraries](http://json.org/) that essentially build JSON structures and you don`t rely exclusively on serialization of objects when building those structures. It does this by providing its own method of building JSON structures for multiple JSON libraries. Current implementation includes support for GSON, Jackson and MongoDB. Not much code is required to support additional implementations.
@@ -31,6 +32,7 @@ Returns
    }
 ]
 ```
+
 ## Extended Examples
 #### Creating array with all allowed JSON values
 ```
@@ -85,3 +87,13 @@ Returns
 }
 ```
 json is instance of com.mongodb.BasicDBObject
+
+## Implementation notes
+* JSON Builder adheres to the [JSON specification](http://json.org/), but allows implementation specific behaviour when inserting objects cast to anything not matching the standard JSON types. Calling toString is the default behaviour, but this allows ie. the MongoDB implementation to insert org.bson.types.ObjectId directly.
+* Version will be bumped from 0.x to 1.x only when contributions from others are made and when I`m convinced the interface is simple and solid.
+
+## Future developments
+The features listed below will hopefully find its way into this or sister libraries
+* Ability to navigate the builder's virtual structure
+* Alternative way of building structures using JSON types instead of builder for those who don`t want to pass a builder up and down the stack.
+
