@@ -90,6 +90,17 @@ Returns
 ```
 In this example, json is an instance of com.mongodb.BasicDBObject .
 
+## How to build
+JSON Builder uses [gradle](https://gradle.org/) as it`s build tool. After cloning the project and if gradle is installed properly you can invoke:
+`gradle build`
+The whole library will be buildt and output is found under build/libs/ .
+It`s also possible to cut it down further by building code for only the libraries you use. Please understand that no extarnal libraries will be added in any case, as that should typically already be provided for in the project you choose to use JSON Builder.
+`gradle deploy -Plibs=gson,jackson`
+Will build a JSON Builder that only supports gson and jackson if that is what you need. All current available variations are gson, jackson, jsonsimple, jsonsmart, minimaljson and mongodb.
+
+## Where to download
+You are welcome to download fully compiled versions at https://github.com/Homyk/JSON-Builder/releases
+
 ## Implementation notes
 * JSON Builder handles errors and edge cases gracefully, trying to create something meaningful and expected instead of throwing exceptions. This allows for a simpler and more forgiving API and smoother learning. Relying on tests to assert your assumptions is a good idea when developing against JSON Builder.
 * JSON Builder adheres to the [JSON specification](http://json.org/) but allows implementation specific behavior when inserting objects cast to anything not matching the standard JSON types. Calling toString is the default behavior, but this allows ie. the MongoDB implementation to insert org.bson.types.ObjectId directly.
@@ -99,4 +110,3 @@ In this example, json is an instance of com.mongodb.BasicDBObject .
 The features listed below will hopefully find its way into this or sister libraries
 * Ability to navigate the builder's virtual structure
 * Alternative way of building structures using JSON types instead of builder for those who don`t want to pass a builder up and down the stack.
-
