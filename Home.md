@@ -90,6 +90,29 @@ Returns
 ```
 In this example, json is an instance of com.mongodb.BasicDBObject .
 
+### Creating json array with loops
+```
+JsonBuilder builder = new JsonBuilder(new JacksonAdapter()).
+  object("array");
+String[] values = {"string1", "string2", "string3"};
+for(String value : values) {
+  builder.array(value);
+}
+Object json = builder.build();
+return json.toString();
+```
+Returns
+```
+{
+  "array": [
+    "string1",
+    "string2",
+    "string3"
+  ]
+}
+```
+In this example, json is an instance of org.codehaus.jackson.node.ObjectNode .
+
 ## How to build
 JSON Builder uses [gradle](https://gradle.org/) as it`s build tool. After cloning the project and if gradle is installed properly you can invoke:
 ```
