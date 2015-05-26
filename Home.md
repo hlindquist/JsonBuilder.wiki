@@ -90,7 +90,7 @@ Returns
 ```
 In this example, json is an instance of com.mongodb.BasicDBObject .
 
-### Creating json array with loops
+#### Creating json array with loops
 ```
 JsonBuilder builder = new JsonBuilder(new JacksonAdapter()).
   object("array");
