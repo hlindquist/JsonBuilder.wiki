@@ -92,10 +92,14 @@ In this example, json is an instance of com.mongodb.BasicDBObject .
 
 ## How to build
 JSON Builder uses [gradle](https://gradle.org/) as it`s build tool. After cloning the project and if gradle is installed properly you can invoke:
-```gradle build```
+```
+gradle build
+```
 The whole library will be buildt and output is found under build/libs/ .
 It`s also possible to cut it down further by building code for only the libraries you use. Please understand that no extarnal libraries will be added in any case, as that should typically already be provided for in the project you choose to use JSON Builder.
-```gradle deploy -Plibs=gson,jackson```
+```
+gradle deploy -Plibs=gson,jackson
+```
 Will build a JSON Builder that only supports gson and jackson if that is what you need. All current available variations are gson, jackson, jsonsimple, jsonsmart, minimaljson and mongodb.
 
 ## Where to download
