@@ -3,6 +3,7 @@
 * [Extended Examples](https://github.com/Homyk/JSON-Builder/wiki#extended-examples)
   * [Creating array with all allowed JSON values](https://github.com/Homyk/JSON-Builder/wiki#creating-array-with-all-allowed-json-values)
   * [Creating multi level objects](https://github.com/Homyk/JSON-Builder/wiki#creating-multi-level-objects)
+  * [Creating json array with loops](https://github.com/Homyk/JSON-Builder/wiki#creating-json-array-with-loops)
 * [How to build](https://github.com/Homyk/JSON-Builder/wiki#how-to-build)
 * [Where to download](https://github.com/Homyk/JSON-Builder/wiki#where-to-download)
 * [Implementation notes](https://github.com/Homyk/JSON-Builder/wiki#implementation-notes)
