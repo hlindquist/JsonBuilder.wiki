@@ -116,12 +116,12 @@ In this example, json is an instance of org.codehaus.jackson.node.ObjectNode .
 ## How to build
 JsonBuilder uses [gradle](https://gradle.org/) as it`s build tool. After cloning the project and if gradle is installed properly you can invoke:
 ```
-gradle build
+gradle pack
 ```
-The whole library will be buildt and output is found under build/libs/ .
+The whole library will be buildt and output is found under build/libs/ (the expected "gradle build" command can not be used to assemble jars because of the subprojects structure).
 It`s also possible to cut it down further by building code for only the libraries you use. Please understand that no extarnal libraries will be added in any case, as that should typically already be provided for in the project you choose to use JsonBuilder.
 ```
-gradle deploy -Plibs=gson,jackson
+gradle pack -Plibs=gson,jackson
 ```
 Will build a JsonBuilder that only supports gson and jackson if that is what you need. All current available variations are gson, jackson, jsonsimple, jsonsmart, minimaljson and mongodb.
 
