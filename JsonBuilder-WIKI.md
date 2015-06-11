@@ -1,4 +1,4 @@
-[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Homyk/JSON-Builder?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Homyk/JsonBuilder?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 # JsonBuilder Documentation
 
 * [Motive](#motive)
