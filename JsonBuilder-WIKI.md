@@ -2,7 +2,7 @@
 # JsonBuilder Documentation
 
 ## Motive
-The JsonBuilder project aims to solve the problem of learning multiple ways to build JSON structures in Java. It will help productivity if you often come across different [libraries](http://json.org/) that essentially build JSON structures and you don`t rely exclusively on serialization of objects when building those structures. It does this by providing its own method of building JSON structures for multiple JSON libraries. Current implementation includes support for gson, jackson, jsonsimple, jsonsmart, minimaljson and mongodb. There`s not much code required to support additional implementations, and tests are shared between implementations.
+The JsonBuilder project aims to solve the problem of learning multiple ways to build JSON structures in Java. It will help productivity if you often come across different [libraries](http://json.org/) that essentially build JSON structures and you don`t rely exclusively on serialization of objects when building those structures. It does this by providing its own method of building JSON structures for multiple JSON libraries. Current implementation includes support for gson, jackson, jsonsimple, jsonsmart, minimaljson and mongodb. There is not much code required to support additional implementations, and tests are shared between implementations.
 
 ## Simple Example
 ```
