@@ -1,14 +1,6 @@
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Homyk/JsonBuilder?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 # JsonBuilder Documentation
 
-* [Motive](#motive)
-* [Simple Example](#simple-example)
-* [Extended Examples](#extended-examples)
- * [Creating array with all allowed JSON values](#creating-array-with-all-allowed-json-values)
- * [Creating multi level objects](#creating-multi-level-objects)
-* [Implementation notes](#implementation-notes)
-* [Future developments](#future-developments)
-
 ## Motive
 The JsonBuilder project aims to solve the problem of learning multiple ways to build JSON structures in Java. It will help productivity if you often come across different [libraries](http://json.org/) that essentially build JSON structures and you don`t rely exclusively on serialization of objects when building those structures. It does this by providing its own method of building JSON structures for multiple JSON libraries. Current implementation includes support for GSON, Jackson and MongoDB. Not much code is required to support additional implementations.
 
